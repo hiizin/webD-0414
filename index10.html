@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natual Harmony Journey</title>
+    <style>
+        /* 기본 스타일 초기화 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #F7F9E9; /* 부드러운 크림색 배경 */
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* 왼쪽 메인 타이틀 */
+        .title-container {
+            padding-left: 10%;
+            z-index: 10;
+        }
+
+        .title-container h1 {
+            font-size: 5rem;
+            color: #2D3E24; /* 짙은 초록색 */
+            line-height: 1.1;
+            font-weight: 800;
+        }
+
+        /* 오른쪽 식물 및 메뉴 영역 */
+        .plant-visual {
+            position: absolute;
+            right: -10%;
+            bottom: -10%;
+            width: 70%;
+            height: 100%;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        /* 식물 화분(흙 부분) */
+        .pot {
+            position: absolute;
+            right: 0;
+            bottom: -150px;
+            width: 500px;
+            height: 500px;
+            background-color: #5D4037;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        /* 공통 잎 스타일 및 메뉴 텍스트 */
+        .leaf {
+            position: absolute;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1A2615;
+            font-weight: bold;
+            font-size: 1.8rem;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+            z-index: 2;
+        }
+
+        .leaf:hover {
+            transform: scale(1.05);
+        }
+
+        /* 상단 잎 (운명의 식물 만나기) */
+        .leaf-1 {
+            background-color: #98D91D;
+            width: 500px;
+            height: 200px;
+            border-radius: 20% 80% 20% 80% / 50% 50% 50% 50%;
+            right: 15%;
+            top: 25%;
+            transform: rotate(-5deg);
+        }
+
+        /* 중간 잎 (식물 도감) */
+        .leaf-2 {
+            background-color: #B2EB3F;
+            width: 450px;
+            height: 180px;
+            border-radius: 80% 20% 80% 20% / 50% 50% 50% 50%;
+            right: 10%;
+            top: 45%;
+            transform: rotate(5deg);
+        }
+
+        /* 하단 잎 (밸런스 가드닝) */
+        .leaf-3 {
+            background-color: #D2FA7C;
+            width: 480px;
+            height: 190px;
+            border-radius: 20% 80% 20% 80% / 50% 50% 50% 50%;
+            right: 12%;
+            top: 65%;
+            transform: rotate(-10deg);
+        }
+
+        /* 반응형 처리 */
+        @media (max-width: 1024px) {
+            .title-container h1 { font-size: 3.5rem; }
+            .leaf { width: 350px; height: 140px; font-size: 1.4rem; }
+            .leaf-1 { right: 5%; }
+            .leaf-2 { right: 2%; }
+            .leaf-3 { right: 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="title-container">
+        <h1>Natual<br>Harmony<br>Journey</h1>
+    </div>
+
+    <div class="plant-visual">
+        <a href="운명의식물.html" class="leaf leaf-1">운명의 식물 만나기</a>
+        <a href="식물도감.html" class="leaf leaf-2">식물 도감</a>
+        <a href="밸런스가드닝.html" class="leaf leaf-3">밸런스 가드닝</a>
+        
+        <div class="pot"></div>
+    </div>
+
+</body>
+</html>

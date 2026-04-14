@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나와 딱 맞는 식물은?</title>
+    <style>
+        /* 배경 및 기본 폰트 설정 */
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #fdfde3; /* 부드러운 연노랑 배경 */
+            font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+        }
+
+        /* 메인 컨테이너 */
+        .quiz-container {
+            text-align: center;
+            width: 100%;
+            max-width: 500px;
+            padding: 20px;
+        }
+
+        /* 제목 스타일 */
+        h1 {
+            color: #2d4a2a; /* 짙은 녹색 */
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            letter-spacing: -1px;
+        }
+
+        /* 프로그레스 바 (진행 표시줄) */
+        .progress-bar-container {
+            position: relative;
+            width: 80%;
+            height: 14px;
+            background-color: #d8f572; /* 밝은 연두색 바 */
+            border-radius: 10px;
+            margin: 0 auto 60px;
+        }
+
+        .progress-handle {
+            position: absolute;
+            top: 50%;
+            left: 15%; /* 진행률에 따라 조절 가능 */
+            transform: translate(-50%, -50%);
+            width: 32px;
+            height: 32px;
+            background-color: white;
+            border-radius: 50%;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border: 1px solid #ddd;
+        }
+
+        /* 질문 영역 */
+        .question-text {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 40px;
+        }
+
+        /* 답변 버튼 그룹 스타일 */
+        .answer-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .answer-btn {
+            width: 80%;
+            padding: 20px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #333;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            /* 그라데이션 적용 */
+            background: linear-gradient(to right, #e1ff87, #aeff8a);
+            transition: transform 0.2s, opacity 0.2s;
+        }
+
+        /* 마우스 호버 효과 */
+        .answer-btn:hover {
+            transform: scale(1.03);
+            opacity: 0.9;
+        }
+
+        .answer-btn:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="quiz-container">
+        <h1>나와 딱 맞는 식물은?</h1>
+
+        <div class="progress-bar-container">
+            <div class="progress-handle"></div>
+        </div>
+
+        <div class="question-text">
+            햇살이 좋은 주말에 나는?
+        </div>
+
+        <div class="answer-list">
+            <button class="answer-btn">집에서 낮잠을 잔다</button>
+            <button class="answer-btn">밖으로 나가 산책을 한다</button>
+            <button class="answer-btn">친구를 불러 피크닉을 즐긴다</button>
+        </div>
+    </div>
+
+</body>
+</html>

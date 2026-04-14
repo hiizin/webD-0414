@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>식물도감 상세페이지</title>
+    <style>
+        :root {
+            --bg-color: #fdfae6; /* 배경색 */
+            --header-bg: #e5e7eb; /* 상단 제목 배경 */
+            --info-bg: #e5e7eb; /* 하단 설명 배경 */
+            --button-bg: #d9f99d; /* 하단 버튼 배경 */
+            --border-color: #374151; /* 선 색상 */
+        }
+
+        body {
+            font-family: "Malgun Gothic", dotum, sans-serif;
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 500px; /* 도감 폭 조절 */
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* 제목 영역 */
+        .header {
+            background-color: var(--header-bg);
+            padding: 10px;
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        /* 이미지 그리드 영역 */
+        .image-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            gap: 15px;
+            aspect-ratio: 3 / 4; /* 전체 이미지 영역 비율 */
+        }
+
+        /* 엑스자 표시가 있는 이미지 박스 공통 */
+        .image-box {
+            border: 1px solid var(--border-color);
+            position: relative;
+            background-color: transparent;
+        }
+
+        /* 엑스자 구현 */
+        .image-box::before, .image-box::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(to top right, transparent calc(50% - 1px), var(--border-color), transparent calc(50% + 1px));
+            pointer-events: none;
+        }
+        .image-box::after {
+            background: linear-gradient(to top left, transparent calc(50% - 1px), var(--border-color), transparent calc(50% + 1px));
+        }
+
+        /* 왼쪽 작은 박스 2개 */
+        .left-box {
+            grid-column: 1;
+        }
+
+        /* 오른쪽 큰 박스 */
+        .right-box {
+            grid-column: 2;
+            grid-row: 1 / span 2; /* 두 칸을 차지 */
+        }
+
+        /* 식물 설명 영역 */
+        .description-box {
+            background-color: var(--info-bg);
+            padding: 20px;
+            border-radius: 4px;
+        }
+
+        .description-box h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 1rem;
+        }
+
+        .description-box ul {
+            list-style-type: disc;
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        .description-box li {
+            margin-bottom: 5px;
+            font-size: 0.95rem;
+        }
+
+        /* 버튼 영역 */
+        .action-button {
+            background-color: var(--button-bg);
+            border: none;
+            padding: 15px;
+            border-radius: 50px; /* 둥근 버튼 */
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            text-align: center;
+            transition: opacity 0.2s;
+        }
+
+        .action-button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            식물이름 한국어 - 영어
+        </div>
+
+        <div class="image-section">
+            <div class="image-box left-box"></div>
+            <div class="image-box left-box"></div>
+            <div class="image-box right-box"></div>
+        </div>
+
+        <div class="description-box">
+            <h3>식물 설명</h3>
+            <ul>
+                <li>품종</li>
+                <li>가격</li>
+                <li>크기</li>
+                <li>생육 난이도</li>
+                <li>원산지</li>
+                <li>기르는 법 (물을 얼마나 먹느냐)</li>
+            </ul>
+        </div>
+
+        <button class="action-button"onclick="location.href='밸런스가드닝.html'">
+            이 식물 밸런스 가드닝 해보기
+        </button>
+    </div>
+
+</body>
+</html>
